@@ -1,0 +1,135 @@
+{
+ "meta": {
+  "title": "Case 5: dashboard",
+  "language": "en",
+  "design_type": "Desktop dashboard",
+  "purpose": "Assumed from the visible content",
+  "audit_type": "uiux",
+  "scope": "Single static image",
+  "assumptions": [],
+  "assessment": "Components that share a role do not share a style.",
+  "recommendations": [],
+  "requires_testing": [
+   "Responsive behaviour",
+   "Loading and empty states"
+  ]
+ },
+ "scores": {},
+ "findings": [
+  {
+   "id": "DL-001",
+   "title": "Metric cards differ in shape and position",
+   "category": "Components",
+   "type": "inconsistency",
+   "severity": "Major",
+   "confidence": "High",
+   "location": "Card row",
+   "bbox": [
+    0.025,
+    0.15,
+    0.95,
+    0.34
+   ],
+   "observed": "Three cards with different radii, sizes, top edges and gaps.",
+   "why": "The data is harder to compare.",
+   "principle": "Component consistency",
+   "impact": "The data is harder to compare.",
+   "solution": "Use one card size, radius and top edge with a 24 px gap.",
+   "steps": [
+    "Use one card size, radius and top edge with a 24 px gap.",
+    "Re-run /recheck on the revised file."
+   ],
+   "source": null,
+   "verification": "Re-run /recheck on the revised file.",
+   "basis": "visible"
+  },
+  {
+   "id": "DL-002",
+   "title": "Buttons have three styles and arbitrary colours",
+   "category": "Components",
+   "type": "inconsistency",
+   "severity": "Major",
+   "confidence": "Medium",
+   "location": "Button row",
+   "bbox": [
+    0.025,
+    0.49,
+    0.37,
+    0.09
+   ],
+   "observed": "Blue, green and purple buttons with three corner shapes.",
+   "why": "Priority of actions is unclear.",
+   "principle": "Consistency and standards",
+   "impact": "Priority of actions is unclear.",
+   "solution": "One primary style and one secondary style.",
+   "steps": [
+    "One primary style and one secondary style.",
+    "Re-run /recheck on the revised file."
+   ],
+   "source": "NNG-HEUR",
+   "verification": "Re-run /recheck on the revised file.",
+   "basis": "visible"
+  },
+  {
+   "id": "DL-003",
+   "title": "Mixed label capitalisation",
+   "category": "Content",
+   "type": "inconsistency",
+   "severity": "Minor",
+   "confidence": "High",
+   "location": "Cards and buttons",
+   "bbox": [
+    0.03,
+    0.18,
+    0.85,
+    0.06
+   ],
+   "observed": "'Revenue', 'orders', 'CUSTOMERS:' and 'refresh'.",
+   "why": "Looks unfinished.",
+   "principle": "Consistency and standards",
+   "impact": "Looks unfinished.",
+   "solution": "Use sentence case without colons.",
+   "steps": [
+    "Use sentence case without colons.",
+    "Re-run /recheck on the revised file."
+   ],
+   "source": "NNG-HEUR",
+   "verification": "Re-run /recheck on the revised file.",
+   "basis": "visible"
+  },
+  {
+   "id": "DL-004",
+   "title": "White text on green button fails contrast",
+   "category": "Accessibility",
+   "type": "accessibility",
+   "severity": "Major",
+   "confidence": "High",
+   "location": "Add button",
+   "bbox": [
+    0.17,
+    0.5,
+    0.105,
+    0.075
+   ],
+   "observed": "White 16 px text on #2e9e50, 3.43:1.",
+   "why": "The label is harder to read.",
+   "principle": "Text contrast 1.4.3",
+   "impact": "The label is harder to read.",
+   "solution": "Darken the green to #1b7a38.",
+   "steps": [
+    "Darken the green to #1b7a38.",
+    "contrast.py; expect at least 4.5:1."
+   ],
+   "source": "W3C-CONTRAST",
+   "verification": "contrast.py; expect at least 4.5:1.",
+   "basis": "measured",
+   "measurement": {
+    "fg": "#ffffff",
+    "bg": "#2e9e50",
+    "ratio": 3.43,
+    "method": "source",
+    "large": false
+   }
+  }
+ ]
+}

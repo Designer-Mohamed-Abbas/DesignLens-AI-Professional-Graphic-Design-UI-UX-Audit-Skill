@@ -1,0 +1,87 @@
+{
+ "meta": {
+  "title": "مثال: شاشة اشتراك",
+  "language": "ar",
+  "design_type": "قسم في موقع",
+  "purpose": "دعوة الزائر للاشتراك",
+  "audit_type": "uiux",
+  "scope": "صورة ثابتة واحدة",
+  "assumptions": [],
+  "assessment": "عنصران نصيان لا يحققان تباين WCAG.",
+  "recommendations": [],
+  "requires_testing": [
+   "حالات الزر عند المرور والتركيز والضغط"
+  ]
+ },
+ "scores": {},
+ "findings": [
+  {
+   "id": "DL-001",
+   "title": "نص الزر ضعيف التباين",
+   "category": "إمكانية الوصول",
+   "type": "accessibility",
+   "severity": "Critical",
+   "confidence": "High",
+   "location": "الزر الأساسي",
+   "bbox": [
+    0.075,
+    0.5,
+    0.45,
+    0.113
+   ],
+   "observed": "أبيض على #ffd54a بنسبة 1.41:1.",
+   "why": "الإجراء الرئيسي صعب القراءة.",
+   "principle": "تباين النص WCAG 1.4.3",
+   "impact": "الإجراء الرئيسي صعب القراءة.",
+   "solution": "استخدم #222222 على نفس الأصفر.",
+   "steps": [
+    "استخدم #222222 على نفس الأصفر.",
+    "قس التباين بعد التعديل."
+   ],
+   "source": "W3C-CONTRAST",
+   "verification": "يجب ألا تقل النسبة عن 4.5:1.",
+   "measurement": {
+    "fg": "#ffffff",
+    "bg": "#ffd54a",
+    "ratio": 1.41,
+    "method": "source",
+    "large": false
+   },
+   "basis": "measured"
+  },
+  {
+   "id": "DL-002",
+   "title": "سطر الطمأنة باهت",
+   "category": "إمكانية الوصول",
+   "type": "accessibility",
+   "severity": "Major",
+   "confidence": "High",
+   "location": "تحت العنوان",
+   "bbox": [
+    0.07,
+    0.26,
+    0.6,
+    0.06
+   ],
+   "observed": "#bbbbbb على أبيض بنسبة 1.92:1.",
+   "why": "المعلومة التي تقلل التردد لا تقرأ.",
+   "principle": "تباين النص WCAG 1.4.3",
+   "impact": "المعلومة التي تقلل التردد لا تقرأ.",
+   "solution": "غمق اللون إلى #595959.",
+   "steps": [
+    "غمق اللون إلى #595959.",
+    "قس التباين بعد التعديل."
+   ],
+   "source": "W3C-CONTRAST",
+   "verification": "يجب ألا تقل النسبة عن 4.5:1.",
+   "measurement": {
+    "fg": "#bbbbbb",
+    "bg": "#ffffff",
+    "ratio": 1.92,
+    "method": "source",
+    "large": false
+   },
+   "basis": "measured"
+  }
+ ]
+}

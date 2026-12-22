@@ -1,0 +1,197 @@
+{
+ "meta": {
+  "title": "Case 4: delete account screen",
+  "language": "en",
+  "design_type": "Mobile app screen",
+  "purpose": "Assumed from the visible content",
+  "audit_type": "uiux",
+  "scope": "Single static image",
+  "assumptions": [],
+  "assessment": "The destructive choice is easy to hit by mistake and the error is unreadable in meaning.",
+  "recommendations": [],
+  "requires_testing": [
+   "Actual hit areas",
+   "Whether a confirmation step follows Delete",
+   "Keyboard and screen reader behaviour"
+  ]
+ },
+ "scores": {},
+ "findings": [
+  {
+   "id": "DL-001",
+   "title": "Delete and Keep look identical",
+   "category": "Error prevention",
+   "type": "usability",
+   "severity": "Critical",
+   "confidence": "High",
+   "location": "Bottom buttons",
+   "bbox": [
+    0.05,
+    0.82,
+    0.9,
+    0.08
+   ],
+   "observed": "Both buttons are the same red, size and weight, side by side.",
+   "why": "Someone can delete the account by mistake.",
+   "principle": "Error prevention",
+   "impact": "Someone can delete the account by mistake.",
+   "solution": "Make Keep a neutral outline button, separate them, and confirm deletion.",
+   "steps": [
+    "Make Keep a neutral outline button, separate them, and confirm deletion.",
+    "Re-run /recheck on the revised file."
+   ],
+   "source": "NNG-HEUR",
+   "verification": "Re-run /recheck on the revised file.",
+   "basis": "visible"
+  },
+  {
+   "id": "DL-002",
+   "title": "Error message is a code",
+   "category": "Error recovery",
+   "type": "usability",
+   "severity": "Major",
+   "confidence": "High",
+   "location": "Under the fields",
+   "bbox": [
+    0.05,
+    0.35,
+    0.5,
+    0.035
+   ],
+   "observed": "'Error 0x80 occurred' with no cause or next step.",
+   "why": "The user cannot recover.",
+   "principle": "Error recovery",
+   "impact": "The user cannot recover.",
+   "solution": "State what failed and what to do, next to the field.",
+   "steps": [
+    "State what failed and what to do, next to the field.",
+    "Re-run /recheck on the revised file."
+   ],
+   "source": "NNG-HEUR",
+   "verification": "Re-run /recheck on the revised file.",
+   "basis": "visible"
+  },
+  {
+   "id": "DL-003",
+   "title": "Placeholders act as labels",
+   "category": "Forms",
+   "type": "usability",
+   "severity": "Major",
+   "confidence": "High",
+   "location": "Both fields",
+   "bbox": [
+    0.05,
+    0.16,
+    0.9,
+    0.17
+   ],
+   "observed": "No visible labels outside the fields.",
+   "why": "The prompt disappears once typing starts.",
+   "principle": "Recognition rather than recall",
+   "impact": "The prompt disappears once typing starts.",
+   "solution": "Add a persistent label above each field.",
+   "steps": [
+    "Add a persistent label above each field.",
+    "Re-run /recheck on the revised file."
+   ],
+   "source": "NNG-HEUR",
+   "verification": "Re-run /recheck on the revised file.",
+   "basis": "visible"
+  },
+  {
+   "id": "DL-004",
+   "title": "Field borders almost invisible",
+   "category": "Accessibility",
+   "type": "accessibility",
+   "severity": "Major",
+   "confidence": "High",
+   "location": "Both fields",
+   "bbox": [
+    0.05,
+    0.16,
+    0.9,
+    0.17
+   ],
+   "observed": "#eeeeee border on white, about 1.16:1.",
+   "why": "Users may not see where to type.",
+   "principle": "Non-text contrast 1.4.11",
+   "impact": "Users may not see where to type.",
+   "solution": "Use a border of #767676 or darker.",
+   "steps": [
+    "Use a border of #767676 or darker.",
+    "contrast.py on border and background; expect 3:1."
+   ],
+   "source": "W3C-NONTEXT",
+   "verification": "contrast.py on border and background; expect 3:1.",
+   "basis": "measured",
+   "measurement": {
+    "fg": "#eeeeee",
+    "bg": "#ffffff",
+    "ratio": 1.16,
+    "method": "source",
+    "large": false
+   }
+  },
+  {
+   "id": "DL-005",
+   "title": "Close control looks very small",
+   "category": "Accessibility",
+   "type": "accessibility",
+   "severity": "Minor",
+   "confidence": "Low",
+   "location": "Top right",
+   "bbox": [
+    0.9,
+    0.015,
+    0.07,
+    0.035
+   ],
+   "observed": "A small 'x' glyph; its hit area is not visible.",
+   "why": "It may be hard to tap.",
+   "principle": "Target size 2.5.8",
+   "impact": "It may be hard to tap.",
+   "solution": "Give it a hit area of at least 24 by 24 CSS px.",
+   "steps": [
+    "Give it a hit area of at least 24 by 24 CSS px.",
+    "Inspect the hit area in the design file."
+   ],
+   "source": "W3C-NEW22",
+   "verification": "Inspect the hit area in the design file.",
+   "basis": "visible"
+  },
+  {
+   "id": "DL-006",
+   "title": "Placeholder text fails contrast",
+   "category": "Accessibility",
+   "type": "accessibility",
+   "severity": "Major",
+   "confidence": "High",
+   "location": "Both fields",
+   "bbox": [
+    0.07,
+    0.18,
+    0.3,
+    0.14
+   ],
+   "observed": "#999999 on white, 2.85:1.",
+   "why": "The only prompt is faint.",
+   "principle": "Text contrast 1.4.3",
+   "impact": "The only prompt is faint.",
+   "solution": "Use #595959 (7:1).",
+   "steps": [
+    "Use #595959 (7:1).",
+    "contrast.py; expect at least 4.5:1."
+   ],
+   "source": "W3C-CONTRAST",
+   "verification": "contrast.py; expect at least 4.5:1.",
+   "basis": "measured",
+   "measurement": {
+    "fg": "#999999",
+    "bg": "#ffffff",
+    "ratio": 2.85,
+    "method": "source",
+    "large": false
+   }
+  }
+ ]
+}

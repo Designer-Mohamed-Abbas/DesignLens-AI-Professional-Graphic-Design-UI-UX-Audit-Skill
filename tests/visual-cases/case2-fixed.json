@@ -1,0 +1,41 @@
+{
+ "meta": {
+  "title": "Case 2 revised poster",
+  "language": "en",
+  "design_type": "Event poster",
+  "purpose": "Assumed from the visible content",
+  "audit_type": "graphic",
+  "scope": "Single static image",
+  "assumptions": [],
+  "assessment": "One clear reading order.",
+  "recommendations": [],
+  "requires_testing": []
+ },
+ "scores": {
+  "composition": {
+   "rating": 4,
+   "note": "Single left axis"
+  },
+  "typography": {
+   "rating": 4,
+   "note": "Two clear levels"
+  },
+  "color": {
+   "rating": 4,
+   "note": "High contrast"
+  },
+  "hierarchy": {
+   "rating": 5,
+   "note": "Event name first"
+  },
+  "communication": {
+   "rating": 5,
+   "note": "Facts grouped"
+  },
+  "consistency": {
+   "rating": 4,
+   "note": "One family"
+  }
+ },
+ "findings": []
+}

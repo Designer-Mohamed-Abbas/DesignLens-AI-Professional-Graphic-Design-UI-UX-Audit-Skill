@@ -1,0 +1,87 @@
+{
+ "meta": {
+  "title": "Case 3: signup screen",
+  "language": "en",
+  "design_type": "Website section",
+  "purpose": "Assumed from the visible content",
+  "audit_type": "uiux",
+  "scope": "Single static image",
+  "assumptions": [],
+  "assessment": "Two text elements fail WCAG contrast.",
+  "recommendations": [],
+  "requires_testing": [
+   "Hover, focus and pressed states of the button"
+  ]
+ },
+ "scores": {},
+ "findings": [
+  {
+   "id": "DL-001",
+   "title": "Button label fails contrast",
+   "category": "Accessibility",
+   "type": "accessibility",
+   "severity": "Critical",
+   "confidence": "High",
+   "location": "Primary button",
+   "bbox": [
+    0.075,
+    0.5,
+    0.45,
+    0.113
+   ],
+   "observed": "White label on #ffd54a, 1.41:1 from the source colours.",
+   "why": "The main action is very hard to read.",
+   "principle": "Text contrast 1.4.3",
+   "impact": "The main action is very hard to read.",
+   "solution": "Use #222222 on the same yellow (about 11.3:1).",
+   "steps": [
+    "Use #222222 on the same yellow (about 11.3:1).",
+    "Run contrast.py; expect at least 4.5:1."
+   ],
+   "source": "W3C-CONTRAST",
+   "verification": "Run contrast.py; expect at least 4.5:1.",
+   "basis": "measured",
+   "measurement": {
+    "fg": "#ffffff",
+    "bg": "#ffd54a",
+    "ratio": 1.41,
+    "method": "source",
+    "large": false
+   }
+  },
+  {
+   "id": "DL-002",
+   "title": "Reassurance text fails contrast",
+   "category": "Accessibility",
+   "type": "accessibility",
+   "severity": "Major",
+   "confidence": "High",
+   "location": "Under the title",
+   "bbox": [
+    0.07,
+    0.26,
+    0.6,
+    0.06
+   ],
+   "observed": "#bbbbbb on white, 1.92:1.",
+   "why": "Terms that reduce hesitation go unread.",
+   "principle": "Text contrast 1.4.3",
+   "impact": "Terms that reduce hesitation go unread.",
+   "solution": "Darken to #595959 (7:1).",
+   "steps": [
+    "Darken to #595959 (7:1).",
+    "Run contrast.py; expect at least 4.5:1."
+   ],
+   "source": "W3C-CONTRAST",
+   "verification": "Run contrast.py; expect at least 4.5:1.",
+   "basis": "measured",
+   "measurement": {
+    "fg": "#bbbbbb",
+    "bg": "#ffffff",
+    "ratio": 1.92,
+    "method": "source",
+    "large": false
+   }
+  }
+ ]
+}

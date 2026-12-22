@@ -1,0 +1,69 @@
+{
+ "meta": {
+  "title": "Case 6: art fair poster",
+  "language": "en",
+  "design_type": "Poster",
+  "purpose": "Assumed from the visible content",
+  "audit_type": "graphic",
+  "scope": "Single static image",
+  "assumptions": [],
+  "assessment": "A deliberate oversized treatment that still communicates. No errors found.",
+  "recommendations": [],
+  "requires_testing": []
+ },
+ "scores": {
+  "composition": {
+   "rating": 4,
+   "note": "Bold, structured"
+  },
+  "typography": {
+   "rating": 4,
+   "note": "Clear levels"
+  },
+  "color": {
+   "rating": 5,
+   "note": "Strong contrast"
+  },
+  "hierarchy": {
+   "rating": 5,
+   "note": "Obvious order"
+  },
+  "communication": {
+   "rating": 4,
+   "note": "Name, dates, venue clear"
+  },
+  "consistency": {
+   "rating": 4,
+   "note": "Coherent"
+  }
+ },
+ "findings": [
+  {
+   "id": "DL-001",
+   "title": "Cropped headline: confirm intent",
+   "category": "Composition",
+   "type": "preference",
+   "severity": "Suggestion",
+   "confidence": "Medium",
+   "location": "Top word",
+   "bbox": [
+    0,
+    0.23,
+    1,
+    0.3
+   ],
+   "observed": "The word LOUD bleeds off both sides and stays readable.",
+   "why": "Reads as intentional; check it survives the final trim.",
+   "principle": "Margins and safe area",
+   "impact": "Reads as intentional; check it survives the final trim.",
+   "solution": "Keep as is; proof the crop at the final size.",
+   "steps": [
+    "Keep as is; proof the crop at the final size.",
+    "Re-run /recheck on the revised file."
+   ],
+   "source": null,
+   "verification": "Re-run /recheck on the revised file.",
+   "basis": "judgment"
+  }
+ ]
+}

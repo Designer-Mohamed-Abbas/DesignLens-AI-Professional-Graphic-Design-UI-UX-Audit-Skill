@@ -1,0 +1,81 @@
+{
+ "meta": {
+  "title": "TodoMVC CSS (third party)",
+  "language": "en",
+  "design_type": "Web app",
+  "purpose": "Assumed from the visible content",
+  "audit_type": "uiux",
+  "scope": "Single static image",
+  "assumptions": [],
+  "assessment": "Clean layout; secondary text is faint.",
+  "recommendations": [],
+  "requires_testing": [
+   "Hover, focus and keyboard behaviour",
+   "Visible label for the input in the accessibility tree"
+  ]
+ },
+ "scores": {},
+ "findings": [
+  {
+   "id": "DL-001",
+   "title": "Placeholder is faint",
+   "category": "Accessibility",
+   "type": "accessibility",
+   "severity": "Major",
+   "confidence": "Medium",
+   "location": "New item field",
+   "bbox": [
+    0.19,
+    0.22,
+    0.39,
+    0.06
+   ],
+   "observed": "Light italic placeholder on white; pixel estimate below 4.5:1.",
+   "why": "The only prompt for the main action is hard to read.",
+   "principle": "Text contrast 1.4.3",
+   "impact": "The only prompt for the main action is hard to read.",
+   "solution": "Darken the placeholder to at least #767676.",
+   "steps": [
+    "Darken the placeholder to at least #767676.",
+    "Measure from the CSS colours; expect at least 4.5:1."
+   ],
+   "source": "W3C-CONTRAST",
+   "verification": "Measure from the CSS colours; expect at least 4.5:1.",
+   "basis": "estimated",
+   "measurement": {
+    "fg": "#989898",
+    "bg": "#fefefe",
+    "ratio": 2.86,
+    "method": "pixels",
+    "large": false
+   }
+  },
+  {
+   "id": "DL-002",
+   "title": "Footnote text is very small and thin",
+   "category": "Typography",
+   "type": "usability",
+   "severity": "Minor",
+   "confidence": "Medium",
+   "location": "Below the card",
+   "bbox": [
+    0.38,
+    0.64,
+    0.23,
+    0.08
+   ],
+   "observed": "Two very small light-weight lines.",
+   "why": "Instructions about editing are easy to miss.",
+   "principle": "Body text size",
+   "impact": "Instructions about editing are easy to miss.",
+   "solution": "Raise to 14 px and use regular weight.",
+   "steps": [
+    "Raise to 14 px and use regular weight.",
+    "Re-run /recheck on the revised file."
+   ],
+   "source": "BUTTERICK",
+   "verification": "Re-run /recheck on the revised file.",
+   "basis": "visible"
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "meta": {
+  "title": "Case 4: delete account screen (revised)",
+  "language": "en",
+  "design_type": "Mobile app screen",
+  "purpose": "Assumed from the visible content",
+  "audit_type": "uiux",
+  "scope": "Single static image",
+  "assumptions": [],
+  "assessment": "The destructive choice is easy to hit by mistake and the error is unreadable in meaning.",
+  "recommendations": [],
+  "requires_testing": [
+   "Actual hit areas",
+   "Whether a confirmation step follows Delete",
+   "Keyboard and screen reader behaviour"
+  ],
+  "recheck": [
+   {
+    "id": "DL-001",
+    "status": "Fixed",
+    "evidence": "Keep is now an outline button, separated from Delete"
+   },
+   {
+    "id": "DL-002",
+    "status": "Fixed",
+    "evidence": "Message names the problem and next step"
+   },
+   {
+    "id": "DL-003",
+    "status": "Fixed",
+    "evidence": "Visible labels above both fields"
+   },
+   {
+    "id": "DL-004",
+    "status": "Fixed",
+    "evidence": "Border #767676 on white, 4.54:1"
+   },
+   {
+    "id": "DL-005",
+    "status": "Cannot verify",
+    "evidence": "Glyph is larger but the hit area is not visible"
+   },
+   {
+    "id": "DL-006",
+    "status": "Fixed",
+    "evidence": "No placeholder text remains"
+   }
+  ]
+ },
+ "scores": {},
+ "findings": [
+  {
+   "id": "DL-005",
+   "title": "Close control looks very small",
+   "category": "Accessibility",
+   "type": "accessibility",
+   "severity": "Minor",
+   "confidence": "Low",
+   "location": "Top right",
+   "bbox": [
+    0.9,
+    0.015,
+    0.07,
+    0.035
+   ],
+   "observed": "A small 'x' glyph; its hit area is not visible.",
+   "why": "It may be hard to tap.",
+   "principle": "Target size 2.5.8",
+   "impact": "It may be hard to tap.",
+   "solution": "Give it a hit area of at least 24 by 24 CSS px.",
+   "steps": [
+    "Give it a hit area of at least 24 by 24 CSS px.",
+    "Inspect the hit area in the design file."
+   ],
+   "source": "W3C-NEW22",
+   "verification": "Inspect the hit area in the design file.",
+   "basis": "visible"
+  }
+ ]
+}

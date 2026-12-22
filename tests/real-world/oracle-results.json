@@ -1,0 +1,300 @@
+[
+ {
+  "page": "todomvc",
+  "target": "h1",
+  "axe": "passes",
+  "axe_ratio": 5.02,
+  "estimate": 5.02,
+  "verdict": "pass"
+ },
+ {
+  "page": "todomvc",
+  "target": ".new-todo",
+  "axe": "passes",
+  "axe_ratio": 18.72,
+  "estimate": 2.86,
+  "verdict": "borderline"
+ },
+ {
+  "page": "todomvc",
+  "target": ".selected",
+  "axe": "passes",
+  "axe_ratio": 18.88,
+  "estimate": 18.88,
+  "verdict": "pass"
+ },
+ {
+  "page": "todomvc",
+  "target": "li:nth-child(2) > a",
+  "axe": "passes",
+  "axe_ratio": 18.88,
+  "estimate": 14.35,
+  "verdict": "pass"
+ },
+ {
+  "page": "todomvc",
+  "target": "li:nth-child(3) > a",
+  "axe": "passes",
+  "axe_ratio": 18.88,
+  "estimate": 14.16,
+  "verdict": "pass"
+ },
+ {
+  "page": "todomvc",
+  "target": "button",
+  "axe": "passes",
+  "axe_ratio": 18.88,
+  "estimate": 14.55,
+  "verdict": "pass"
+ },
+ {
+  "page": "todomvc",
+  "target": "p:nth-child(1)",
+  "axe": "passes",
+  "axe_ratio": 7.75,
+  "estimate": 3.96,
+  "verdict": "borderline"
+ },
+ {
+  "page": "todomvc",
+  "target": "li:nth-child(1) > div > label",
+  "axe": "incomplete",
+  "axe_ratio": 0,
+  "estimate": 9.15,
+  "verdict": "pass"
+ },
+ {
+  "page": "todomvc",
+  "target": ".completed > div > label",
+  "axe": "incomplete",
+  "axe_ratio": 0,
+  "estimate": 3.03,
+  "verdict": "borderline"
+ },
+ {
+  "page": "todomvc",
+  "target": "span",
+  "axe": "incomplete",
+  "axe_ratio": 0,
+  "estimate": 14.16,
+  "verdict": "pass"
+ },
+ {
+  "page": "todomvc",
+  "target": "strong",
+  "axe": "incomplete",
+  "axe_ratio": 0,
+  "estimate": 6.48,
+  "verdict": "pass"
+ },
+ {
+  "page": "todomvc",
+  "target": "p:nth-child(2)",
+  "axe": "incomplete",
+  "axe_ratio": 0,
+  "estimate": 3.99,
+  "verdict": "borderline"
+ },
+ {
+  "page": "bootstrap-en",
+  "target": ".text-black-50",
+  "axe": "violations",
+  "axe_ratio": 3.94,
+  "estimate": 4.0,
+  "verdict": "borderline"
+ },
+ {
+  "page": "bootstrap-en",
+  "target": ".text-warning",
+  "axe": "violations",
+  "axe_ratio": 1.63,
+  "estimate": 1.63,
+  "verdict": "fail"
+ },
+ {
+  "page": "bootstrap-en",
+  "target": ".text-info",
+  "axe": "violations",
+  "axe_ratio": 1.95,
+  "estimate": 1.96,
+  "verdict": "fail"
+ },
+ {
+  "page": "bootstrap-en",
+  "target": ".btn-info",
+  "axe": "violations",
+  "axe_ratio": 1.95,
+  "estimate": 1.96,
+  "verdict": "fail"
+ },
+ {
+  "page": "bootstrap-en",
+  "target": ".btn-light",
+  "axe": "violations",
+  "axe_ratio": 4.44,
+  "estimate": 4.45,
+  "verdict": "borderline"
+ },
+ {
+  "page": "bootstrap-en",
+  "target": ".bg-warning",
+  "axe": "violations",
+  "axe_ratio": 1.63,
+  "estimate": 1.63,
+  "verdict": "fail"
+ },
+ {
+  "page": "bootstrap-en",
+  "target": "h3",
+  "axe": "passes",
+  "axe_ratio": 15.42,
+  "estimate": 15.43,
+  "verdict": "pass"
+ },
+ {
+  "page": "bootstrap-en",
+  "target": ".text-secondary:nth-child(2)",
+  "axe": "passes",
+  "axe_ratio": 4.68,
+  "estimate": 4.69,
+  "verdict": "borderline"
+ },
+ {
+  "page": "bootstrap-en",
+  "target": "div",
+  "axe": "passes",
+  "axe_ratio": 7.21,
+  "estimate": 7.21,
+  "verdict": "pass"
+ },
+ {
+  "page": "bootstrap-en",
+  "target": ".btn-primary",
+  "axe": "passes",
+  "axe_ratio": 4.5,
+  "estimate": 4.5,
+  "verdict": "borderline"
+ },
+ {
+  "page": "bootstrap-en",
+  "target": ".btn-success",
+  "axe": "passes",
+  "axe_ratio": 4.53,
+  "estimate": 4.53,
+  "verdict": "borderline"
+ },
+ {
+  "page": "bootstrap-en",
+  "target": ".bg-dark",
+  "axe": "passes",
+  "axe_ratio": 15.42,
+  "estimate": 15.43,
+  "verdict": "pass"
+ },
+ {
+  "page": "bootstrap-ar",
+  "target": "h3",
+  "axe": "passes",
+  "axe_ratio": 15.42,
+  "estimate": 15.43,
+  "verdict": "pass"
+ },
+ {
+  "page": "bootstrap-ar",
+  "target": ".text-black-50",
+  "axe": "same-css-as-en",
+  "axe_ratio": 3.94,
+  "estimate": 4.0,
+  "verdict": "borderline",
+  "box": [
+   0.774,
+   0.163,
+   0.192,
+   0.031
+  ]
+ },
+ {
+  "page": "bootstrap-ar",
+  "target": ".text-warning",
+  "axe": "same-css-as-en",
+  "axe_ratio": 1.63,
+  "estimate": 1.63,
+  "verdict": "fail",
+  "box": [
+   0.743,
+   0.225,
+   0.222,
+   0.031
+  ]
+ },
+ {
+  "page": "bootstrap-ar",
+  "target": ".text-info",
+  "axe": "same-css-as-en",
+  "axe_ratio": 1.95,
+  "estimate": 1.96,
+  "verdict": "fail",
+  "box": [
+   0.8,
+   0.287,
+   0.166,
+   0.031
+  ]
+ },
+ {
+  "page": "bootstrap-ar",
+  "target": ".btn-info",
+  "axe": "same-css-as-en",
+  "axe_ratio": 1.95,
+  "estimate": 1.96,
+  "verdict": "fail",
+  "box": [
+   0.717,
+   0.361,
+   0.056,
+   0.031
+  ]
+ },
+ {
+  "page": "bootstrap-ar",
+  "target": ".btn-light",
+  "axe": "same-css-as-en",
+  "axe_ratio": 4.44,
+  "estimate": 4.45,
+  "verdict": "borderline",
+  "box": [
+   0.632,
+   0.361,
+   0.042,
+   0.031
+  ]
+ },
+ {
+  "page": "bootstrap-ar",
+  "target": ".btn-primary",
+  "axe": "same-css-as-en",
+  "axe_ratio": 4.5,
+  "estimate": 4.5,
+  "verdict": "borderline",
+  "box": [
+   0.9,
+   0.361,
+   0.047,
+   0.031
+  ]
+ },
+ {
+  "page": "bootstrap-ar",
+  "target": ".btn-success",
+  "axe": "same-css-as-en",
+  "axe_ratio": 4.53,
+  "estimate": 4.53,
+  "verdict": "borderline",
+  "box": [
+   0.817,
+   0.361,
+   0.039,
+   0.031
+  ]
+ }
+]

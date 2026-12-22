@@ -1,0 +1,86 @@
+{
+ "meta": {
+  "title": "Case 2: event poster",
+  "language": "en",
+  "design_type": "Event poster",
+  "purpose": "Assumed from the visible content",
+  "audit_type": "graphic",
+  "scope": "Single static image",
+  "assumptions": [],
+  "assessment": "All items compete; there is no reading order.",
+  "recommendations": [],
+  "requires_testing": []
+ },
+ "scores": {
+  "composition": {
+   "rating": 1,
+   "note": "Scattered"
+  },
+  "typography": {
+   "rating": 2,
+   "note": "One style"
+  },
+  "color": {
+   "rating": 4,
+   "note": "High contrast"
+  },
+  "hierarchy": {
+   "rating": 0,
+   "note": "None"
+  },
+  "communication": {
+   "rating": 2,
+   "note": "Readable but unordered"
+  },
+  "consistency": {
+   "rating": 4,
+   "note": "Single style"
+  }
+ },
+ "findings": [
+  {
+   "id": "DL-001",
+   "title": "No focal point",
+   "category": "Hierarchy",
+   "type": "usability",
+   "severity": "Major",
+   "confidence": "High",
+   "location": "Whole poster",
+   "bbox": null,
+   "observed": "Six lines share one size, weight and colour.",
+   "why": "The event name does not stand out.",
+   "principle": "Visual hierarchy",
+   "impact": "The event name does not stand out.",
+   "solution": "Set the event name about three times larger than the details.",
+   "steps": [
+    "Set the event name about three times larger than the details.",
+    "Re-run /recheck on the revised file."
+   ],
+   "source": "NNG-VISUAL",
+   "verification": "Re-run /recheck on the revised file.",
+   "basis": "visible"
+  },
+  {
+   "id": "DL-002",
+   "title": "Related details are scattered",
+   "category": "Spacing",
+   "type": "usability",
+   "severity": "Major",
+   "confidence": "High",
+   "location": "Whole poster",
+   "bbox": null,
+   "observed": "Date, venue, entry and booking sit in separate corners.",
+   "why": "Viewers must hunt to assemble the facts.",
+   "principle": "Proximity",
+   "impact": "Viewers must hunt to assemble the facts.",
+   "solution": "Group date, venue and entry in one aligned block, with booking directly below.",
+   "steps": [
+    "Group date, venue and entry in one aligned block, with booking directly below.",
+    "Re-run /recheck on the revised file."
+   ],
+   "source": "NNG-PROX",
+   "verification": "Re-run /recheck on the revised file.",
+   "basis": "visible"
+  }
+ ]
+}

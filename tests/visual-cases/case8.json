@@ -1,0 +1,18 @@
+{
+ "meta": {
+  "title": "Case 8: mark without context",
+  "language": "en",
+  "design_type": "Possibly a logo",
+  "purpose": "Unknown",
+  "audit_type": "graphic",
+  "scope": "Single static image",
+  "assumptions": [],
+  "assessment": "Not enough context for a reliable verdict.",
+  "recommendations": [],
+  "requires_testing": [
+   "Brand brief, audience, usage sizes and where the mark will appear"
+  ]
+ },
+ "scores": {},
+ "findings": []
+}

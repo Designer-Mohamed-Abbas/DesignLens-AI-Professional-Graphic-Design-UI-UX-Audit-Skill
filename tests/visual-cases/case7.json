@@ -1,0 +1,43 @@
+{
+ "meta": {
+  "title": "Case 7: low resolution",
+  "language": "en",
+  "design_type": "Announcement graphic",
+  "purpose": "Assumed from the visible content",
+  "audit_type": "graphic",
+  "scope": "Single static image",
+  "assumptions": [
+   "800 by 800 is the delivered size"
+  ],
+  "assessment": "Too blurred to judge the small text reliably.",
+  "recommendations": [],
+  "requires_testing": [
+   "Typography and spacing, once a sharp export is supplied"
+  ]
+ },
+ "scores": {},
+ "findings": [
+  {
+   "id": "DL-001",
+   "title": "Image is visibly under-resolved",
+   "category": "Production",
+   "type": "error",
+   "severity": "Critical",
+   "confidence": "High",
+   "location": "Whole image",
+   "bbox": null,
+   "observed": "Edges are soft throughout; the small line cannot be read reliably.",
+   "why": "The details and address are lost.",
+   "principle": "Image resolution",
+   "impact": "The details and address are lost.",
+   "solution": "Export again from the source at 1080 px or more.",
+   "steps": [
+    "Export again from the source at 1080 px or more.",
+    "Re-run /recheck on the revised file."
+   ],
+   "source": null,
+   "verification": "Re-run /recheck on the revised file.",
+   "basis": "visible"
+  }
+ ]
+}

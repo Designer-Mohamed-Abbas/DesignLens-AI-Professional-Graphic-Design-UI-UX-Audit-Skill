@@ -1,0 +1,150 @@
+{
+ "meta": {
+  "title": "Case 1: social ad",
+  "language": "en",
+  "design_type": "Social media advertisement",
+  "purpose": "Assumed from the visible content",
+  "audit_type": "graphic",
+  "scope": "Single static image",
+  "assumptions": [],
+  "assessment": "The offer is cut off and the action is nearly invisible.",
+  "recommendations": [],
+  "requires_testing": []
+ },
+ "scores": {
+  "composition": {
+   "rating": 1,
+   "note": "Clipped line, large empty lower half"
+  },
+  "typography": {
+   "rating": 1,
+   "note": "Mixed families, tiny body"
+  },
+  "color": {
+   "rating": 4,
+   "note": "Dark on cream reads well"
+  },
+  "hierarchy": {
+   "rating": 1,
+   "note": "Offer and action not dominant"
+  },
+  "communication": {
+   "rating": 1,
+   "note": "Offer incomplete"
+  },
+  "consistency": {
+   "rating": 1,
+   "note": "Two unrelated styles"
+  }
+ },
+ "findings": [
+  {
+   "id": "DL-001",
+   "title": "Offer line is clipped",
+   "category": "Layout",
+   "type": "error",
+   "severity": "Critical",
+   "confidence": "High",
+   "location": "Upper right",
+   "bbox": [
+    0.36,
+    0.14,
+    0.64,
+    0.09
+   ],
+   "observed": "The offer line runs past the right edge; the last word is incomplete.",
+   "why": "The main offer cannot be read in full.",
+   "principle": "Margins and safe area",
+   "impact": "The main offer cannot be read in full.",
+   "solution": "Break the line into two and keep at least 40 px side margins.",
+   "steps": [
+    "Break the line into two and keep at least 40 px side margins.",
+    "Re-run /recheck on the revised file."
+   ],
+   "source": null,
+   "verification": "Re-run /recheck on the revised file.",
+   "basis": "visible"
+  },
+  {
+   "id": "DL-002",
+   "title": "Body copy is tiny and repetitive",
+   "category": "Typography",
+   "type": "usability",
+   "severity": "Major",
+   "confidence": "Medium",
+   "location": "Middle",
+   "bbox": [
+    0.04,
+    0.37,
+    0.82,
+    0.12
+   ],
+   "observed": "Four identical small lines form a dense block.",
+   "why": "Likely unreadable on a phone; repetition adds nothing.",
+   "principle": "Body text size",
+   "impact": "Likely unreadable on a phone; repetition adds nothing.",
+   "solution": "Keep one sentence and set it at 28 px or more on this 800 px canvas.",
+   "steps": [
+    "Keep one sentence and set it at 28 px or more on this 800 px canvas.",
+    "Re-run /recheck on the revised file."
+   ],
+   "source": "BUTTERICK",
+   "verification": "Re-run /recheck on the revised file.",
+   "basis": "visible"
+  },
+  {
+   "id": "DL-003",
+   "title": "Call to action barely visible",
+   "category": "Hierarchy",
+   "type": "usability",
+   "severity": "Major",
+   "confidence": "High",
+   "location": "Bottom right",
+   "bbox": [
+    0.64,
+    0.89,
+    0.11,
+    0.04
+   ],
+   "observed": "'Shop now' is small plain text.",
+   "why": "Readers do not know what to do next.",
+   "principle": "Contrast as emphasis",
+   "impact": "Readers do not know what to do next.",
+   "solution": "Make it a filled button with text of 28 px or more, near the offer.",
+   "steps": [
+    "Make it a filled button with text of 28 px or more, near the offer.",
+    "Re-run /recheck on the revised file."
+   ],
+   "source": "NNG-VISUAL",
+   "verification": "Re-run /recheck on the revised file.",
+   "basis": "visible"
+  },
+  {
+   "id": "DL-004",
+   "title": "Unrelated typefaces and no shared axis",
+   "category": "Typography",
+   "type": "inconsistency",
+   "severity": "Minor",
+   "confidence": "High",
+   "location": "Headline and offer",
+   "bbox": [
+    0.04,
+    0.06,
+    0.48,
+    0.08
+   ],
+   "observed": "A serif headline and a monospace offer start at different left positions.",
+   "why": "The pieces read as unrelated.",
+   "principle": "Typographic hierarchy",
+   "impact": "The pieces read as unrelated.",
+   "solution": "Use one family in two weights and align both to a 40 px left margin.",
+   "steps": [
+    "Use one family in two weights and align both to a 40 px left margin.",
+    "Re-run /recheck on the revised file."
+   ],
+   "source": "NNG-VISUAL",
+   "verification": "Re-run /recheck on the revised file.",
+   "basis": "visible"
+  }
+ ]
+}

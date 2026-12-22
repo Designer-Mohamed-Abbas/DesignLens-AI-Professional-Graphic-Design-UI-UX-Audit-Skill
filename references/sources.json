@@ -1,0 +1,92 @@
+{
+ "W3C-FOCUSVIS": {
+  "url": "https://www.w3.org/WAI/WCAG22/Understanding/focus-visible",
+  "title": "W3C WAI: Understanding SC 2.4.7 Focus Visible, level AA",
+  "type": "official-standard guidance",
+  "date": "date not recorded"
+ },
+ "W3C-SPACING": {
+  "url": "https://www.w3.org/WAI/WCAG22/Understanding/text-spacing",
+  "title": "W3C WAI: Understanding SC 1.4.12 Text Spacing, level AA",
+  "type": "official-standard guidance",
+  "date": "date not recorded"
+ },
+ "W3C-VISPRES": {
+  "url": "https://www.w3.org/WAI/WCAG22/Understanding/visual-presentation",
+  "title": "W3C WAI: Understanding SC 1.4.8 Visual Presentation, level AAA",
+  "type": "official-standard guidance",
+  "date": "date not recorded"
+ },
+ "W3C-WCAG22": {
+  "url": "https://www.w3.org/TR/WCAG22/",
+  "title": "W3C: Web Content Accessibility Guidelines 2.2",
+  "type": "official standard",
+  "date": "date not recorded"
+ },
+ "W3C-ALREQ": {
+  "url": "https://www.w3.org/TR/alreq/",
+  "title": "W3C: Arabic & Persian Layout Requirements",
+  "type": "Group Draft Note (work in progress, not a standard)",
+  "date": "2025-10-02"
+ },
+ "W3C-CONTRAST": {
+  "url": "https://www.w3.org/WAI/WCAG21/Understanding/contrast-minimum",
+  "title": "W3C WAI: Understanding SC 1.4.3 (WCAG 2.1)",
+  "type": "official-standard guidance",
+  "date": "date not recorded"
+ },
+ "W3C-NONTEXT": {
+  "url": "https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast",
+  "title": "W3C WAI: Understanding SC 1.4.11 (WCAG 2.2)",
+  "type": "official-standard guidance",
+  "date": "date not recorded"
+ },
+ "W3C-FOCUS": {
+  "url": "https://www.w3.org/WAI/WCAG22/Understanding/focus-appearance",
+  "title": "W3C WAI: Understanding SC 2.4.13, level AAA (WCAG 2.2)",
+  "type": "official-standard guidance",
+  "date": "date not recorded"
+ },
+ "W3C-NEW22": {
+  "url": "https://www.w3.org/WAI/standards-guidelines/wcag/new-in-22/",
+  "title": "W3C WAI: What's New in WCAG 2.2",
+  "type": "official-standard guidance",
+  "date": "date not recorded"
+ },
+ "NNG-HEUR": {
+  "url": "https://www.nngroup.com/articles/ten-usability-heuristics/",
+  "title": "Nielsen Norman Group: 10 Usability Heuristics",
+  "type": "professional recommendation",
+  "date": "heuristics first published 1994"
+ },
+ "NNG-PROX": {
+  "url": "https://www.nngroup.com/articles/gestalt-proximity/",
+  "title": "Nielsen Norman Group: Proximity Principle",
+  "type": "professional recommendation",
+  "date": "date not recorded"
+ },
+ "NNG-VISUAL": {
+  "url": "https://www.nngroup.com/articles/principles-visual-design/",
+  "title": "Nielsen Norman Group: 5 Principles of Visual Design",
+  "type": "professional recommendation",
+  "date": "date not recorded"
+ },
+ "BUTTERICK": {
+  "url": "https://practicaltypography.com/summary-of-key-rules.html",
+  "title": "Butterick's Practical Typography: Summary of key rules",
+  "type": "professional recommendation",
+  "date": "date not recorded"
+ },
+ "BUTTERICK-LINE": {
+  "url": "https://practicaltypography.com/line-length.html",
+  "title": "Butterick's Practical Typography: Line length",
+  "type": "professional recommendation",
+  "date": "date not recorded"
+ },
+ "LAWSOFUX": {
+  "url": "https://lawsofux.com/index.md",
+  "title": "Laws of UX (Jon Yablonski)",
+  "type": "professional recommendation",
+  "date": "date not recorded"
+ }
+}
